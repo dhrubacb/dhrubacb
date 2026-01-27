@@ -1,5 +1,14 @@
 ## Hi there 👋
-
+I am a Senior backend engineer with 8 years of experience building, running and scaling
+distributed systems in banking and high-traffic consumer environments. Most of my
+work has been on Java-based backend services, designing microservices with Spring
+Boot, AWS cloud/on-premises and event-driven systems with Kafka, and dealing with
+real-world challenges around latency, reliability and data security. I've worked
+on performance-critical recommendation systems and scaled services to millions of
+daily users, with a particular focus on low-latency optimization through caching
+strategies and Java performance tuning. I've built pipelines for stable release,
+taken responsibility for code quality, and mentored junior engineers. Passionate
+about building performant, secure, and maintainable backend systems.
 <!--
 **dhrubacb/dhrubacb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
